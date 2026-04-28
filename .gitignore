@@ -1,0 +1,13 @@
+node_modules/
+.firebase/
+.env
+.env.local
+.env.*.local
+frontend/dist/
+functions/node_modules/
+functions/.env
+functions/.secret.local
+*.log
+__pycache__/
+*.pyc
+
